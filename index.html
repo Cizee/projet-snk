@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- balise vue en cours qui prépare le responsive design. Elle demande au téléphone d'adapter la largeur d'affichage à la taille réelle de l'écran de l'appareil. -->
+    <link rel="stylesheet" href="style.css">
+    <title>L'Attaque des Titans - SNK</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>L'ATTAQUE DES TITANS</h1>
+        <p>Shingeki no Kyojin</p>
+    </header>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Navigation -->
+        <div class="nav-container">
+            <ul>
+                <li><a href="#univers">L'Univers</a></li>
+                <li><a href="#murs">Les Murs</a></li>
+                <li><a href="#personnages">Personnages</a></li>
+                <li><a href="#titans">Les Titans</a></li>
+            </ul>
+        </div>
+
+        <!-- Image d'accroche -->
+        <div class="img-container">
+            <img src="banniere-snk.jpg" alt="Bannière L'Attaque des Titans">
+        </div>
+
+        <!-- Section 1 : Univers -->
+        <div id="univers" class="section">
+            <h2>L'Univers</h2>
+            <p>Depuis plus d'un siècle, l'humanité vit enfermée derrière trois murailles géantes pour se protéger des Titans, des créatures humanoïdes qui dévorent les humains.</p>
+        </div>
+
+        <!-- Section 2 : Les Murs (Utilisation de Flexbox) -->
+        <div id="murs" class="section">
+            <h2>Les Trois Murs</h2>
+            <div class="flex-contenu">
+                <div class="bloc-carte">
+                    <h3>Mur Maria</h3>
+                    <p>Le mur le plus externe, protégeant les terres agricoles et les districts frontaliers.</p>
+                </div>
+                <div class="bloc-carte">
+                    <h3>Mur Rose</h3>
+                    <p>Le mur intermédiaire, deuxième ligne de défense de l'humanité.</p>
+                </div>
+                <div class="bloc-carte">
+                    <h3>Mur Sina</h3>
+                    <p>Le mur intérieur abritant la capitale, la noblesse et le Roi.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3 : Personnages principaux (Utilisation de Flexbox) -->
+        <div id="personnages" class="section">
+            <h2>Personnages Principaux</h2>
+            <div class="flex-contenu">
+                <div class="bloc-carte">
+                    <h3>Eren Jäger</h3>
+                    <p>Animé par un désir de liberté, il jure d'exterminer tous les Titans.</p>
+                </div>
+                <div class="bloc-carte">
+                    <h3>Mikasa Ackermann</h3>
+                    <p>Combattante prodigieuse qui consacre sa vie à protéger Eren.</p>
+                </div>
+                <div class="bloc-carte">
+                    <h3>Armin Arlelt</h3>
+                    <p>Stratège brillant dont l'intelligence sauve le groupe à plusieurs reprises.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4 : Les Titans -->
+        <div id="titans" class="section">
+            <h2>La Menace des Titans</h2>
+            <div class="flex-contenu">
+                <div class="bloc-carte">
+                    <h3>Titan Colossal</h3>
+                    <p>Un géant de 60 mètres qui surpasse la hauteur des Murs.</p>
+                </div>
+                <div class="bloc-carte">
+                    <h3>Titan Cuirassé</h3>
+                    <p>Un Titan de 15 mètres protégé par une armure très résistante.</p>
+                </div>
+            </div>
+            <p class="lien-externe">
+                <a href="https://th.bing.com/th/id/R.b420efdd36981ef0c4a1590e4cbfb82a?rik=gJfmOog%2fG5XsCA&riu=http%3a%2f%2fimages.wikia.com%2fshingeki-no-kyojin%2fpt-br%2fimages%2f3%2f34%2fWalls.jpg&ehk=7eRU2SUSmBJTi4a%2f52Il%2bZ5EiTTAiIMJoL%2fCBycGC0s%3d&risl=&pid=ImgRaw&r=0" target="_blank">Voir la carte des murs</a>
+            </p>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Projet SNK - Clothilde Pasdeloup</p>
+    </footer>
+
+</body>
+</html>

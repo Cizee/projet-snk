@@ -1,0 +1,150 @@
+/* Astuce du cours : Reset général des marges et box-sizing pour inclure les bordures et le padding dans la largeur des boîtes, et remet à zéro les marges par défaut des navigateurs */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Base du document */
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(18, 18, 18);
+    color: rgb(255, 255, 255);
+}
+
+/* Header */
+header {
+    background-color: rgb(43, 58, 40);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid rgb(122, 28, 28);
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+header p {
+    font-size: 14px;
+    color: rgb(204, 204, 204);
+    font-style: italic;
+}
+
+/* Navigation avec Flexbox */
+.nav-container {
+    background-color: rgb(26, 26, 26);
+    padding: 10px;
+}
+
+.nav-container ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-container li {
+    margin: 0 15px;
+}
+
+.nav-container a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-container a:hover {
+    color: rgb(255, 204, 0);
+}
+
+/* Image principale avec object-fit */
+.img-container {
+    width: 80%;
+    height: 300px;
+    margin: 20px auto;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Sections principales */
+.section {
+    background-color: rgb(242, 239, 233);
+    color: rgb(34, 34, 34);
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.section h2 {
+    color: rgb(122, 28, 28);
+    margin-bottom: 15px;
+}
+
+/* Organisation Flexbox des cartes*/
+.flex-contenu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bloc-carte {
+    width: calc(100% / 3 - 10px); /* Calcul de largeur 3 colonnes comme dans le cours */
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(204, 204, 204);
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.bloc-carte h3 {
+    color: rgb(43, 58, 40);
+    margin-bottom: 5px;
+}
+
+.lien-externe {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.lien-externe a {
+    color: rgb(122, 28, 28);
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    height: 60px;
+    background-color: rgb(0, 0, 0);
+    color: rgb(136, 136, 136);
+    text-align: center;
+    line-height: 60px;
+    margin-top: 30px;
+}
+
+/* Responsive avec Media Query (Chapitre 07 du cours) */
+@media screen and (max-width: 800px) { /* Toutes les règles à l'intérieur s'appliquent uniquement si l'écran fait 800 pixels ou moins */
+
+    .nav-container ul { /* (Sur le menu) : Change le sens de Flexbox. Au lieu de mettre les liens en ligne, elle les empile verticalement en colonne pour que ce soit facile à cliquer sur mobile */
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-container li {
+        margin: 5px 0;
+    }
+
+    .bloc-carte {
+        width: 100%; /* Passer à 1 seule colonne sur mobile */
+    }
+
+    .section, .img-container {
+        width: 95%;
+    }
+}
