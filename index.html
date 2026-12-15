@@ -12,6 +12,8 @@
     <header>
         <h1>L'ATTAQUE DES TITANS</h1>
         <p>Shingeki no Kyojin</p>
+        <!-- Bouton ajouté pour le Dark Mode / Light Mode -->
+        <button id="btn-theme">Mode Clair</button>
     </header>
 
     <!-- Main -->
@@ -24,6 +26,8 @@
                 <li><a href="#murs">Les Murs</a></li>
                 <li><a href="#personnages">Personnages</a></li>
                 <li><a href="#titans">Les Titans</a></li>
+                <li><a href="#divisions">Divisions</a></li>
+                <li><a href="#recrutement">Recrutement</a></li>
             </ul>
         </div>
 
@@ -94,6 +98,51 @@
             </p>
         </div>
 
+        <!-- Section 5 : Les Divisions (Rendu Tabs) -->
+        <div id="divisions" class="section">
+            <h2>Les Divisions de l'Armée</h2>
+
+            <div class="tabs-boutons">
+                <button class="tab-btn active" onclick="changerTab(0)">Bataillon d'Exploration</button>
+                <button class="tab-btn" onclick="changerTab(1)">Garnison</button>
+                <button class="tab-btn" onclick="changerTab(2)">Brigades Spéciales</button>
+            </div>
+
+            <div class="tab-contenu active">
+                <h3>Le Bataillon d'Exploration</h3>
+                <p>L'unité d'élite qui sort en dehors des Murs pour reconquérir le territoire et affronter les Titans.</p>
+            </div>
+
+            <div class="tab-contenu">
+                <h3>La Garnison</h3>
+                <p>Les soldats chargés de protéger, surveiller et réparer les trois Murs.</p>
+            </div>
+
+            <div class="tab-contenu">
+                <h3>Les Brigades Spéciales</h3>
+                <p>La police militaire qui protège le Roi et maintient l'ordre à l'intérieur du Mur Sina.</p>
+            </div>
+        </div>
+
+        <!-- Section 6 : Formulaire d'inscription (Rendu Formulaire) -->
+        <div id="recrutement" class="section">
+            <h2>Rejoindre l'Armée</h2>
+            <p>Inscris-toi pour connaître ton affectation :</p>
+
+            <div class="formulaire-snk">
+                <input type="text" id="input-prenom" placeholder="Ton prénom">
+                <input type="number" id="input-age" placeholder="Ton âge">
+                <select id="select-division">
+                    <option value="Bataillon d'Exploration">Bataillon d'Exploration</option>
+                    <option value="Garnison">Garnison</option>
+                    <option value="Brigades Spéciales">Brigades Spéciales</option>
+                </select>
+                <button type="button" id="btn-valider">Valider</button>
+            </div>
+
+            <p id="message-recrue"></p>
+        </div>
+
     </main>
 
     <!-- Footer -->
@@ -101,5 +150,8 @@
         <p>Projet SNK - Clothilde Pasdeloup</p>
     </footer>
 
+    <!-- Importation des scripts JS avant la fermeture du body (vu en cours) -->
+    <script src="main.js"></script>
+    <script src="combat.js"></script>
 </body>
 </html>
